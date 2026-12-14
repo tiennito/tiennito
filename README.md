@@ -80,6 +80,9 @@ Additional Technologies
 
 I am currently strengthening my knowledge and preparing to pursue certifications related to:
 
+IT Specialist - Cybersecurity 
+https://www.credly.com/earner/earned/badge/c7322833-9c51-451e-b81e-73f292bf87c1
+
 Google Prompting Essentials Specialization
 https://www.coursera.org/account/accomplishments/specialization/FL53Q8CA2WXG
 
@@ -102,7 +105,7 @@ Developed an academic e-commerce project designed for both web and mobile users.
 
 I am open to learning opportunities, project collaborations, internships, and connections with other developers and cybersecurity enthusiasts.
 
-- Email: tientsong@gmail.com
+- Email: tientsong@gmail.com | tien.hernandez1212@gmail.com
 - LinkedIn: https://www.linkedin.com/in/sebastien-hernandez-889b073b5
 - GitHub: https://github.com/tiennito
 
