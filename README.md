@@ -81,7 +81,7 @@ Additional Technologies
 I am currently strengthening my knowledge and preparing to pursue certifications related to:
 
 IT Specialist - Cybersecurity 
-https://www.credly.com/earner/earned/badge/c7322833-9c51-451e-b81e-73f292bf87c1
+https://www.credly.com/badges/c7322833-9c51-451e-b81e-73f292bf87c1/public_url
 
 Google Prompting Essentials Specialization
 https://www.coursera.org/account/accomplishments/specialization/FL53Q8CA2WXG
